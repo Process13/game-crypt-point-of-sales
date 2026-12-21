@@ -1,4 +1,7 @@
 import java.util.Scanner;
+// import ShopController
+// import RentalController
+// import BookingController
 
 public class Navigator {
     Scanner scanner;
