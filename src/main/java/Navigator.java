@@ -1,3 +1,4 @@
+import java.util.HashMap;
 import java.util.Scanner;
 // import ShopController
 // import RentalController
@@ -25,7 +26,7 @@ public class Navigator {
         boolean doContinue = true;
         while (doContinue) {
             displayMainMenu();
-            IO.print("Selection: ");
+            IO.print("Val: ");
             int userSelection = Integer.parseInt(scanner.nextLine());
             IO.println();
 
@@ -56,24 +57,24 @@ public class Navigator {
     }
 
     private void displayMainMenu() {
-        IO.println("Please make your selection by pressing the corresponding number:");
+        IO.println("Gör ditt val genom att knappa in respektive siffra:");
         IO.println(
-                "1. Show product list" + "\n" +
-                "2. Register a purchase" + "\n" +
-                "3. Register a rental" + "\n" +
-                "4. Return a rental" + "\n" +
-                "5. Book gaming table" + "\n" +
-                "6. Register a new customer" + "\n" +
-                "7. Quit" + "\n"
+                "1. Visa produktlista" + "\n" +
+                "2. Registrera ett köp" + "\n" +
+                "3. Registrera uthyrning" + "\n" +
+                "4. Återlämna uthyrning" + "\n" +
+                "5. Boka spelbord" + "\n" +
+                "6. Registrera ny kund" + "\n" +
+                "7. Avsluta programmet" + "\n"
         );
     }
 
     private void exitPrompt() {
-        IO.print("Are you sure you want to exit? y/n: ");
+        IO.print("Är du säker på att du vill stänga programmet? j/n: ");
 
         String userConfirmation = scanner.nextLine().trim().toLowerCase();
-        if (userConfirmation.equals("y") || userConfirmation.equals("yes")) {
-            IO.println("Bye, see you later!");
+        if (userConfirmation.equals("j") || userConfirmation.equals("ja")) {
+            IO.println("Hejdå, välkommen åter!");
             System.exit(0);
         }
     }
