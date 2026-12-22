@@ -25,6 +25,10 @@ public class RentalBoardGame implements Rentable{
         return boardGame;
     }
 
+    public int getProductNumber() {
+        return boardGame.getProductNumber();
+    }
+
     public Customer getRentedBy() {
         return rentedBy;
     }
