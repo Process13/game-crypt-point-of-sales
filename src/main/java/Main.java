@@ -1,5 +1,11 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 void main() {
-    IO.println("Hellooooo");
+    Scanner scanner = new Scanner(System.in);
+
+    new Navigator(
+            scanner//,
+            // customerController,
+            // shopController,
+            // rentalController,
+            // bookingController
+    ).mainMenu();
 }
