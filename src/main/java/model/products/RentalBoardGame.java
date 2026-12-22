@@ -57,6 +57,10 @@ public class RentalBoardGame implements Rentable{
         return true;
     }
     @Override
+    public boolean isAvailable() {
+        return rentedBy == null;
+    }
+    @Override
     public boolean returnProduct() {
         if (!isAvailable()) {
             return false;
