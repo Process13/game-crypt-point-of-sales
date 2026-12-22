@@ -3,6 +3,7 @@ void main() {
 
     new Navigator(
             scanner//,
+            // customerController,
             // shopController,
             // rentalController,
             // bookingController
